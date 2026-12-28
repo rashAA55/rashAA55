@@ -1,12 +1,11 @@
 # Hi, I'm Rashed Bader Alqahtani
 
-Third-year cybersecurity student building my skills in **OT/ICS security**: protecting the systems that run factories, water and energy.
+Third-year cybersecurity student and **aspiring OT/ICS security specialist**. I want to protect the systems that run factories, water and energy.
 
 ### Working on now
 
 - OT/ICS fundamentals through hands-on TryHackMe labs
-- Preparing for the CCNA
-- Planning my first OpenPLC and Modbus lab
+- Planning a series of OT labs, starting with OpenPLC
 
 ### Main project
 
